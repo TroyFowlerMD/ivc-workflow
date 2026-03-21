@@ -545,31 +545,12 @@ main { padding: 0 0 64px; }
         <span class="icon">⚠️</span>
         Special Considerations
       </h2>
-      <ul class="checklist" id="considerations-checklist">
-        <li onclick="toggleCheck(this)">
-          <span class="checkbox">✓</span>
-          <span class="check-text">Separate the patient from other patients for safety</span>
-        </li>
-        <li onclick="toggleCheck(this)">
-          <span class="checkbox">✓</span>
-          <span class="check-text">1:1 / Line of Sight
-            <span class="sub">Until a provider has assessed and ordered a lower level of observation</span>
-          </span>
-        </li>
-        <li onclick="toggleCheck(this)">
-          <span class="checkbox">✓</span>
-          <span class="check-text">Does the patient have a guardian?</span>
-        </li>
-        <li onclick="toggleCheck(this)">
-          <span class="checkbox">✓</span>
-          <span class="check-text">Check for advance directives / psychiatric advance directives</span>
-        </li>
-        <li onclick="toggleCheck(this)">
-          <span class="checkbox">✓</span>
-          <span class="check-text">Interpreter needed?
-            <span class="sub">The petition documentation has a field for this — determine now to avoid delays at the magistrate's office</span>
-          </span>
-        </li>
+      <ul class="criteria-list">
+        <li>Separate the patient from other patients for safety</li>
+        <li>1:1 / Line of Sight until a provider has assessed and ordered a lower level of observation</li>
+        <li>Does the patient have a guardian?</li>
+        <li>Check for advance directives / psychiatric advance directives</li>
+        <li>Interpreter needed? The petition documentation has a field for this — determine now to avoid delays at the magistrate's office</li>
       </ul>
     </section>
 
@@ -597,12 +578,6 @@ main { padding: 0 0 64px; }
           <span class="checkbox">✓</span>
           <span class="check-text">Provider assesses the patient
             <span class="sub">In consultation with team members, the provider may decide to suspend or continue the IVC process</span>
-          </span>
-        </li>
-        <li onclick="toggleCheck(this)">
-          <span class="checkbox">✓</span>
-          <span class="check-text">Provider documents clinical findings supporting IVC criteria in a <strong>Significant Event</strong> note
-            <span class="sub">Document clinical facts only — petition language should not appear in the medical record</span>
           </span>
         </li>
 
@@ -633,15 +608,8 @@ main { padding: 0 0 64px; }
 
         <li onclick="toggleCheck(this)">
           <span class="checkbox">✓</span>
-          <span class="check-text">Treatment team delegates roles and responsibilities to staff
-            <span class="sub">A staff member with first-hand knowledge of the patient will be designated the "Petitioner" and informed of appropriate details of the case by other team members</span>
-          </span>
-        </li>
-        <li onclick="toggleCheck(this)">
-          <span class="checkbox">✓</span>
-          <span class="check-text">
-            <strong>Consider: should the physician be the petitioner?</strong>
-            <span class="sub">If the petitioner is a physician or eligible psychologist who examined the patient, they qualify as a commitment examiner — this bypasses the first exam at the receiving facility (G.S. 122C-263(b)(1)), which can speed admission</span>
+          <span class="check-text">Treatment team delegates roles and responsibilities to staff and designates a petitioner
+            <span class="sub"><strong>During business hours:</strong> Ideally the physician goes to the magistrate, but another staff designee with first-hand knowledge may go if the provider is unable to.<br><strong>Overnight / after hours:</strong> The provider should remain at the hospital. A staff member with first-hand knowledge is designated and sent to the magistrate's office.</span>
           </span>
         </li>
         <li onclick="toggleCheck(this)">
@@ -663,17 +631,14 @@ main { padding: 0 0 64px; }
         <li onclick="toggleCheck(this)">
           <span class="checkbox">✓</span>
           <span class="check-text">
-            <strong>If petitioner is NOT a commitment examiner:</strong> Do not sign the petition until in front of a magistrate
-            <span class="sub">Petitioner takes the petition to the Buncombe County Magistrate's Office — all new petitions go to the Magistrate's Office regardless of the day or time</span>
+            <strong>DO NOT sign the petition before leaving JFK.</strong> The petitioner must sign the petition in front of the magistrate — the magistrate must witness the signature.
+            <span class="sub">Petitioner takes the unsigned petition to the Buncombe County Magistrate's Office. All new petitions go to the Magistrate's Office regardless of the day or time.</span>
             <span class="detail">📍 20 Davidson Drive, Asheville, NC 28801 &nbsp;|&nbsp; ☎️ 828-250-4698</span>
           </span>
         </li>
         <li onclick="toggleCheck(this)">
           <span class="checkbox">✓</span>
-          <span class="check-text">
-            <strong>If petitioner IS a commitment examiner (physician/psychologist):</strong> Sign the petition before a notary (on-site or via video notarization), then file through eCourts
-            <span class="sub">G.S. 122C-261(d1) — commitment examiners sign before any official authorized to administer oaths (notary), not the magistrate. Remote video notarization available under G.S. 10B-25 through July 1, 2026.</span>
-          </span>
+          <span class="check-text">Petitioner signs the petition under oath before the magistrate</span>
         </li>
         <li onclick="toggleCheck(this)">
           <span class="checkbox">✓</span>
@@ -727,7 +692,13 @@ main { padding: 0 0 64px; }
         </li>
         <li onclick="toggleCheck(this)">
           <span class="checkbox">✓</span>
-          <span class="check-text">A discharge note is written by the provider</span>
+          <span class="check-text">A discharge note is written by the provider (if applicable)</span>
+        </li>
+        <li onclick="toggleCheck(this)">
+          <span class="checkbox">✓</span>
+          <span class="check-text">Provider documents clinical findings supporting IVC criteria in a <strong>Significant Event</strong> note
+            <span class="sub">Document clinical facts only — petition language should not appear in the medical record</span>
+          </span>
         </li>
         <li onclick="toggleCheck(this)">
           <span class="checkbox">✓</span>
@@ -762,7 +733,7 @@ main { padding: 0 0 64px; }
           <tr><td>Patient Advocate</td><td>☎️ <a href="tel:828-231-6763">828-231-6763</a> (Work Cell)</td></tr>
           <tr><td>Mission Hospital Charge Nurse</td><td>☎️ <a href="tel:828-213-1863">828-213-1863</a></td></tr>
           <tr><td>Mission Hospital Psych Intake</td><td>☎️ <a href="tel:828-641-5043">828-641-5043</a></td></tr>
-          <tr><td>eCourts / CE Certification Questions</td><td>✉️ <a href="mailto:IVCCommunication@dhhs.nc.gov">IVCCommunication@dhhs.nc.gov</a> (Tanya Thacker)</td></tr>
+          <tr><td>DHHS IVC Questions</td><td>✉️ <a href="mailto:IVCCommunication@dhhs.nc.gov">IVCCommunication@dhhs.nc.gov</a> (Tanya Thacker)</td></tr>
         </tbody>
       </table>
     </section>
@@ -773,17 +744,9 @@ main { padding: 0 0 64px; }
         <span class="icon">📜</span>
         Quick Legal Reference
       </h2>
-      <div class="callout callout-info" style="margin-bottom:14px;">
-        <div class="callout-label">Commitment Examiner Status</div>
-        Any MD/DO is automatically a commitment examiner per G.S. 122C-263.1(a), Session Law 2023-103 (HB 193), Section 13, effective April 1, 2024. No separate certification required.
-      </div>
-      <div class="callout callout-info" style="margin-bottom:14px;">
-        <div class="callout-label">First Exam Bypass</div>
-        If the petitioner is a commitment examiner who recommends inpatient commitment, the first examination at the receiving facility is bypassed (G.S. 122C-263(b)(1)). The second exam still occurs within 24 hours at the receiving 24-hour facility (G.S. 122C-266).
-      </div>
-      <div class="callout callout-warning" style="margin-bottom:14px;">
-        <div class="callout-label">Notary Requirement</div>
-        When a commitment examiner files via eCourts, the oath must be administered by a notary — not a magistrate. The notary requirement is constitutionally mandated (see <em>In re Ingram</em>). Video notarization is available under G.S. 10B-25 through July 1, 2026.
+      <div class="callout callout-critical" style="margin-bottom:14px;">
+        <div class="callout-label">Do Not Pre-Sign</div>
+        The petitioner must NOT sign the petition form before bringing it to the magistrate. The magistrate must witness the petitioner sign and administer the oath in person.
       </div>
       <div class="callout callout-info" style="margin-bottom:0;">
         <div class="callout-label">Useful Links</div>
@@ -792,7 +755,6 @@ main { padding: 0 0 64px; }
           <li style="padding:4px 0;">🏛️ <a href="https://www.ncdhhs.gov/divisions/mental-health-developmental-disabilities-and-substance-use-services/ivc/involuntary-commitment-forms-and-processes" target="_blank">NC DHHS — IVC Forms and Processes</a></li>
           <li style="padding:4px 0;">📊 <a href="https://www.ncdhhs.gov/ivc-flow-chart-101325-jj-ok/download?attachment" target="_blank">DHHS IVC Flow Chart (10/13/2025)</a></li>
           <li style="padding:4px 0;">🎓 <a href="https://www.ncdhhs.gov/providers/provider-information/mental-health-development-disabilities-substance-use-services-and-traumatic-brain-injuries/first-level-commitment-examiner-certification" target="_blank">DHHS — Commitment Examiner Certification Training</a></li>
-          <li style="padding:4px 0;">💻 <a href="https://efilenc.tylertech.cloud/OfsEfsp/ui/landing" target="_blank">eCourts File &amp; Serve Portal</a></li>
         </ul>
       </div>
     </section>
